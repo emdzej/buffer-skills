@@ -13,7 +13,8 @@ Posting is public and hard to take back: deleting a post in Buffer does not remo
 YouTube once it has gone out. So the procedure is always **prepare → show → approve → send → confirm**, and one
 approval covers exactly one post on one channel.
 
-All commands use the `buffer-api` skill's `scripts/buffer.py` (`~/.claude/skills/buffer-api/scripts/buffer.py`).
+All commands use the `buffer-api` skill's `scripts/buffer.py`. It's installed next to this skill, so from this
+skill's folder it is `../buffer-api/scripts/buffer.py`.
 
 ## Procedure
 

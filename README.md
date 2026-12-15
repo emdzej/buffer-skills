@@ -19,7 +19,8 @@ approving every post before it goes out.
    ```
 
    On other systems, export `BUFFER_API_KEY` from a secret manager instead.
-3. Install the skills for Claude Code:
+3. Install. The skills follow the [Agent Skills](https://agentskills.io/specification) format, so any client that
+   reads it can use them; keep both skill folders side by side. For Claude Code:
 
    ```bash
    ln -s "$PWD/skills/buffer-api" ~/.claude/skills/buffer-api
